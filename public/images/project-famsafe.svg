@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#0B0E09"/>
+  <g opacity="0.12" stroke="#C6F36B" stroke-width="1">
+    <path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960"/>
+    <path d="M120 0V540M240 0V540M360 0V540M480 0V540M600 0V540M720 0V540M840 0V540"/>
+  </g>
+  <rect x="72" y="64" width="816" height="412" fill="#11140F" fill-opacity="0.9" stroke="#C6F36B" stroke-opacity="0.28"/>
+  <rect x="72" y="64" width="816" height="38" fill="#0D100B" stroke="#C6F36B" stroke-opacity="0.2"/>
+  <circle cx="96" cy="83" r="4.5" fill="#C6F36B"/>
+  <text x="114" y="87" fill="#93958E" font-family="monospace" font-size="12">FAMSAFE // FAMILY DOCUMENT VAULT</text>
+  <text x="772" y="87" fill="#C6F36B" font-family="monospace" font-size="11">PRJ_04</text>
+  <rect x="112" y="142" width="330" height="294" fill="#080907" stroke="#C6F36B" stroke-opacity="0.32"/>
+  <rect x="184" y="198" width="186" height="148" stroke="#C6F36B" stroke-width="1.5"/>
+  <path d="M236 198V172C236 148 318 148 318 172V198" stroke="#C6F36B" stroke-width="1.5"/>
+  <circle cx="277" cy="272" r="14" fill="#C6F36B"/>
+  <text x="172" y="392" fill="#C6F36B" font-family="monospace" font-size="12">ACCESS CONTROLLED VAULT</text>
+  <rect x="470" y="142" width="378" height="84" fill="#080907" stroke="#C6F36B" stroke-opacity="0.22"/>
+  <text x="496" y="190" fill="#F5F5F0" font-family="monospace" font-size="13">DOCUMENT_ORGANIZATION</text>
+  <rect x="470" y="246" width="378" height="84" fill="#080907" stroke="#C6F36B" stroke-opacity="0.22"/>
+  <text x="496" y="294" fill="#F5F5F0" font-family="monospace" font-size="13">FAMILY_ACCESS_SHARING</text>
+  <rect x="470" y="350" width="378" height="84" fill="#080907" stroke="#C6F36B" stroke-opacity="0.22"/>
+  <text x="496" y="398" fill="#C6F36B" font-family="monospace" font-size="13">FIREBASE_INTEGRATION</text>
+</svg>

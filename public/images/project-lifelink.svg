@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#0B0E09"/>
+  <g opacity="0.12" stroke="#C6F36B" stroke-width="1">
+    <path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960"/>
+    <path d="M120 0V540M240 0V540M360 0V540M480 0V540M600 0V540M720 0V540M840 0V540"/>
+  </g>
+  <line x1="180" y1="0" x2="820" y2="540" stroke="#C6F36B" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="72" y="64" width="816" height="412" fill="#11140F" fill-opacity="0.9" stroke="#C6F36B" stroke-opacity="0.28"/>
+  <rect x="72" y="64" width="816" height="38" fill="#0D100B" stroke="#C6F36B" stroke-opacity="0.2"/>
+  <circle cx="96" cy="83" r="4.5" fill="#C6F36B"/>
+  <text x="114" y="87" fill="#93958E" font-family="monospace" font-size="12">LIFELINK // BLOOD DONATION NETWORK</text>
+  <text x="772" y="87" fill="#C6F36B" font-family="monospace" font-size="11">PRJ_02</text>
+  <!-- Network Nodes -->
+  <circle cx="480" cy="282" r="54" fill="#080907" stroke="#C6F36B" stroke-width="2"/>
+  <text x="440" y="286" fill="#C6F36B" font-family="monospace" font-size="13">LIFELINK</text>
+  <line x1="250" y1="192" x2="432" y2="262" stroke="#C6F36B" stroke-opacity="0.45" stroke-dasharray="5 5"/>
+  <line x1="710" y1="192" x2="528" y2="262" stroke="#C6F36B" stroke-opacity="0.45" stroke-dasharray="5 5"/>
+  <line x1="250" y1="382" x2="432" y2="306" stroke="#C6F36B" stroke-opacity="0.45" stroke-dasharray="5 5"/>
+  <line x1="710" y1="382" x2="528" y2="306" stroke="#C6F36B" stroke-opacity="0.45" stroke-dasharray="5 5"/>
+  <rect x="120" y="152" width="180" height="72" fill="#080907" stroke="#C6F36B" stroke-opacity="0.35"/>
+  <text x="142" y="193" fill="#F5F5F0" font-family="monospace" font-size="12">DONOR_REGISTRY</text>
+  <rect x="660" y="152" width="180" height="72" fill="#080907" stroke="#C6F36B" stroke-opacity="0.35"/>
+  <text x="682" y="193" fill="#F5F5F0" font-family="monospace" font-size="12">BLOOD_REQUESTS</text>
+  <rect x="120" y="346" width="180" height="72" fill="#080907" stroke="#C6F36B" stroke-opacity="0.35"/>
+  <text x="142" y="387" fill="#F5F5F0" font-family="monospace" font-size="12">DONOR_DISCOVERY</text>
+  <rect x="660" y="346" width="180" height="72" fill="#080907" stroke="#C6F36B" stroke-opacity="0.35"/>
+  <text x="682" y="387" fill="#F5F5F0" font-family="monospace" font-size="12">BLOOD_BANKS</text>
+  <text x="364" y="446" fill="#93958E" font-family="monospace" font-size="11">MERN STACK // MONGODB · EXPRESS · REACT · NODE</text>
+</svg>

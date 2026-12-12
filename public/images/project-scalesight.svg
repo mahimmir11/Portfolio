@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#0B0E09"/>
+  <g opacity="0.12" stroke="#C6F36B" stroke-width="1">
+    <path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960"/>
+    <path d="M120 0V540M240 0V540M360 0V540M480 0V540M600 0V540M720 0V540M840 0V540"/>
+  </g>
+  <line x1="80" y1="500" x2="880" y2="40" stroke="#C6F36B" stroke-opacity="0.25" stroke-width="2"/>
+  <rect x="72" y="64" width="816" height="412" fill="#11140F" fill-opacity="0.9" stroke="#C6F36B" stroke-opacity="0.28"/>
+  <rect x="72" y="64" width="816" height="38" fill="#0D100B" stroke="#C6F36B" stroke-opacity="0.2"/>
+  <circle cx="96" cy="83" r="4.5" fill="#C6F36B"/>
+  <text x="114" y="87" fill="#93958E" font-family="monospace" font-size="12">SCALESIGHT.IN // GLOBAL FINANCIAL ADVISORY</text>
+  <text x="772" y="87" fill="#C6F36B" font-family="monospace" font-size="11">LIVE_SITE</text>
+  <text x="118" y="216" fill="#F5F5F0" font-family="sans-serif" font-weight="700" font-size="60">SCALESIGHT</text>
+  <text x="120" y="256" fill="#C6F36B" font-family="monospace" font-size="14">INDIA &amp; UAE · FINANCIAL ADVISORY PLATFORM</text>
+  <rect x="120" y="308" width="210" height="118" fill="#080907" stroke="#C6F36B" stroke-opacity="0.32"/>
+  <text x="142" y="352" fill="#C6F36B" font-family="monospace" font-size="12">INDIA_CORRIDOR</text>
+  <text x="142" y="384" fill="#93958E" font-family="monospace" font-size="11">ADVISORY SERVICES</text>
+  <rect x="358" y="308" width="210" height="118" fill="#080907" stroke="#C6F36B" stroke-opacity="0.32"/>
+  <text x="380" y="352" fill="#F5F5F0" font-family="monospace" font-size="12">UAE_CORRIDOR</text>
+  <text x="380" y="384" fill="#93958E" font-family="monospace" font-size="11">CROSS-BORDER</text>
+  <rect x="596" y="308" width="244" height="118" fill="#080907" stroke="#C6F36B" stroke-opacity="0.32"/>
+  <text x="618" y="352" fill="#C6F36B" font-family="monospace" font-size="12">RESPONSIVE_UI</text>
+  <text x="618" y="384" fill="#93958E" font-family="monospace" font-size="11">REACT + TAILWIND CSS</text>
+</svg>

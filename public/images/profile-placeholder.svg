@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" fill="none">
+  <rect width="480" height="560" fill="#0D100B"/>
+  <g opacity="0.14" stroke="#C6F36B" stroke-width="1">
+    <path d="M0 80H480M0 160H480M0 240H480M0 320H480M0 400H480M0 480H480"/>
+    <path d="M80 0V560M160 0V560M240 0V560M320 0V560M400 0V560"/>
+  </g>
+  <radialGradient id="glow" cx="50%" cy="42%" r="48%">
+    <stop offset="0%" stop-color="#C6F36B" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#080907" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="480" height="560" fill="url(#glow)"/>
+  <!-- Diagonal laser accent -->
+  <line x1="-40" y1="480" x2="520" y2="80" stroke="#C6F36B" stroke-opacity="0.22" stroke-width="1.5"/>
+  <!-- Stylized HUD Developer Silhouette -->
+  <circle cx="240" cy="196" r="64" stroke="#C6F36B" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="240" cy="196" r="48" fill="#11140F" stroke="#C6F36B" stroke-opacity="0.8" stroke-width="1.5"/>
+  <path d="M126 436C126 364 176 312 240 312C304 312 354 364 354 436" fill="#11140F" stroke="#C6F36B" stroke-opacity="0.65" stroke-width="1.5"/>
+  <path d="M158 436C158 386 194 348 240 348C286 348 322 386 322 436" stroke="#C6F36B" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- Crosshair & Telemetry Labels -->
+  <path d="M240 112V132M240 260V280M156 196H176M304 196H324" stroke="#C6F36B" stroke-width="1.5"/>
+  <rect x="24" y="24" width="176" height="26" fill="#080907" fill-opacity="0.8" stroke="#C6F36B" stroke-opacity="0.3"/>
+  <text x="36" y="41" fill="#C6F36B" font-family="monospace" font-size="11" letter-spacing="1.5">IMG_SLOT // PROFILE</text>
+  <rect x="24" y="492" width="432" height="44" fill="#080907" fill-opacity="0.88" stroke="#C6F36B" stroke-opacity="0.22"/>
+  <text x="40" y="512" fill="#F5F5F0" font-family="monospace" font-size="11" letter-spacing="1">MAHIM HUSSAIN MIR</text>
+  <text x="40" y="527" fill="#93958E" font-family="monospace" font-size="10">PLACEHOLDER // SWAP IN public/images/profile-placeholder.svg</text>
+</svg>
