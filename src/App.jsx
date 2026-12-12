@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { MotionConfig } from 'motion/react';
 import BootLoader from './components/BootLoader';
 import Navbar from './components/Navbar';
@@ -11,6 +11,7 @@ import DevLogs from './sections/DevLogs';
 import ExperienceEducation from './sections/ExperienceEducation';
 import Contact from './sections/Contact';
 import Footer from './sections/Footer';
+import AllProjectsPage from './pages/AllProjectsPage';
 
 const SECTION_IDS = [
   'hero',
@@ -22,9 +23,52 @@ const SECTION_IDS = [
   'contact',
 ];
 
+function isProjectsRoute() {
+  return window.location.pathname.replace(/\/+$/, '') === '/projects';
+}
+
 export default function App() {
   const [booted, setBooted] = useState(false);
-  const activeSection = useActiveSection(SECTION_IDS);
+  const [view, setView] = useState(() => (isProjectsRoute() ? 'projects' : 'home'));
+  const activeSection = useActiveSection(SECTION_IDS, view);
+
+  useEffect(() => {
+    const handlePopState = () => {
+      setView(isProjectsRoute() ? 'projects' : 'home');
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    };
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
+
+  const openAllProjects = () => {
+    if (!isProjectsRoute()) {
+      window.history.pushState({}, '', '/projects');
+    }
+    setView('projects');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const navigateHomeSection = (sectionId = 'hero') => {
+    const scrollTarget = () => {
+      if (!sectionId || sectionId === 'hero') {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+      const el = document.getElementById(sectionId);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth' });
+      }
+    };
+
+    if (view !== 'home') {
+      window.history.pushState({}, '', sectionId === 'hero' ? '/' : `/#${sectionId}`);
+      setView('home');
+      setTimeout(scrollTarget, 60);
+    } else {
+      scrollTarget();
+    }
+  };
 
   return (
     <MotionConfig reducedMotion="user">
@@ -38,16 +82,25 @@ export default function App() {
 
         {!booted && <BootLoader onComplete={() => setBooted(true)} />}
 
-        <Navbar activeSection={activeSection} />
+        <Navbar
+          activeSection={view === 'projects' ? 'projects' : activeSection}
+          onNavigate={navigateHomeSection}
+        />
 
         <main id="main-content">
-          <Hero />
-          <About />
-          <Projects />
-          <Skills />
-          <DevLogs />
-          <ExperienceEducation />
-          <Contact />
+          {view === 'projects' ? (
+            <AllProjectsPage onBackHome={() => navigateHomeSection('projects')} />
+          ) : (
+            <>
+              <Hero />
+              <About />
+              <Projects onViewAllProjects={openAllProjects} />
+              <Skills />
+              <DevLogs />
+              <ExperienceEducation />
+              <Contact />
+            </>
+          )}
         </main>
 
         <Footer />

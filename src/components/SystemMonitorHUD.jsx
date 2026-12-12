@@ -1,14 +1,13 @@
 import { useEffect, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
-import { PROJECTS } from '../data/projects';
 
 export default function SystemMonitorHUD() {
   const shouldReduceMotion = useReducedMotion();
-  const targetProjects = PROJECTS.length;
+  const featuredTarget = 3;
 
   const [cpuLoad, setCpuLoad] = useState(75);
   const [memUsage, setMemUsage] = useState(42);
-  const [projectCount, setProjectCount] = useState(shouldReduceMotion ? targetProjects : 0);
+  const [projectCount, setProjectCount] = useState(shouldReduceMotion ? featuredTarget : 0);
 
   // Decorative animated telemetry bars (visual interface element only)
   useEffect(() => {
@@ -16,13 +15,13 @@ export default function SystemMonitorHUD() {
 
     const countTimer = setInterval(() => {
       setProjectCount((prev) => {
-        if (prev >= targetProjects) {
+        if (prev >= featuredTarget) {
           clearInterval(countTimer);
-          return targetProjects;
+          return featuredTarget;
         }
         return prev + 1;
       });
-    }, 110);
+    }, 140);
 
     const telemetryInterval = setInterval(() => {
       setCpuLoad((prev) => {
@@ -41,9 +40,9 @@ export default function SystemMonitorHUD() {
       clearInterval(countTimer);
       clearInterval(telemetryInterval);
     };
-  }, [shouldReduceMotion, targetProjects]);
+  }, [shouldReduceMotion]);
 
-  const formattedProjects = String(projectCount).padStart(2, '0');
+  const formattedProjects = `${String(projectCount).padStart(2, '0')}+`;
 
   return (
     <motion.div

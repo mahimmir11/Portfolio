@@ -32,7 +32,7 @@ export const DEV_LOGS = [
     id: 'log-04',
     date: 'FULL STACK BUILD',
     type: 'PROJECT',
-    title: 'NEXHIRE // Internship & Placement Management System',
+    title: 'NexHire // Internship & Placement Management System',
     description:
       'Architected placement tracking connecting students, recruiters, and placement admins with React.js, Node.js, Express.js, MySQL, and Prisma ORM.',
     tags: ['React.js', 'Node.js', 'Express.js', 'MySQL', 'Prisma ORM'],

@@ -10,11 +10,15 @@ const NAV_LINKS = [
   { id: 'contact', label: 'CONTACT', href: '#contact' },
 ];
 
-export default function Navbar({ activeSection }) {
+export default function Navbar({ activeSection, onNavigate }) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  const handleLinkClick = () => {
+  const handleLinkClick = (e, sectionId) => {
     setMobileOpen(false);
+    if (onNavigate) {
+      e.preventDefault();
+      onNavigate(sectionId);
+    }
   };
 
   return (
@@ -25,7 +29,8 @@ export default function Navbar({ activeSection }) {
       >
         {/* Left: Brand */}
         <a
-          href="#hero"
+          href="/#hero"
+          onClick={(e) => handleLinkClick(e, 'hero')}
           className="group flex items-center font-mono text-sm font-bold tracking-[0.14em] text-[#F5F5F0] transition-colors hover:text-[#C6F36B]"
         >
           <span>{PROFILE.brand}</span>
@@ -38,7 +43,8 @@ export default function Navbar({ activeSection }) {
             return (
               <li key={item.id} className="relative">
                 <a
-                  href={item.href}
+                  href={`/${item.href}`}
+                  onClick={(e) => handleLinkClick(e, item.id)}
                   className={`relative inline-block py-1 font-mono text-xs tracking-[0.16em] uppercase transition-colors duration-200 ${
                     isActive
                       ? 'text-[#F5F5F0]'
@@ -100,8 +106,8 @@ export default function Navbar({ activeSection }) {
                 return (
                   <li key={item.id}>
                     <a
-                      href={item.href}
-                      onClick={handleLinkClick}
+                      href={`/${item.href}`}
+                      onClick={(e) => handleLinkClick(e, item.id)}
                       className={`flex items-center justify-between border-l-2 px-3 py-2.5 font-mono text-xs tracking-[0.16em] uppercase transition-colors ${
                         isActive
                           ? 'border-[#C6F36B] bg-[#C6F36B]/10 text-[#C6F36B]'

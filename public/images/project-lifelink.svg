@@ -1,29 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
-  <rect width="960" height="540" fill="#0B0E09"/>
-  <g opacity="0.12" stroke="#C6F36B" stroke-width="1">
-    <path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960"/>
-    <path d="M120 0V540M240 0V540M360 0V540M480 0V540M600 0V540M720 0V540M840 0V540"/>
-  </g>
-  <line x1="180" y1="0" x2="820" y2="540" stroke="#C6F36B" stroke-opacity="0.22" stroke-width="2"/>
-  <rect x="72" y="64" width="816" height="412" fill="#11140F" fill-opacity="0.9" stroke="#C6F36B" stroke-opacity="0.28"/>
-  <rect x="72" y="64" width="816" height="38" fill="#0D100B" stroke="#C6F36B" stroke-opacity="0.2"/>
-  <circle cx="96" cy="83" r="4.5" fill="#C6F36B"/>
-  <text x="114" y="87" fill="#93958E" font-family="monospace" font-size="12">LIFELINK // BLOOD DONATION NETWORK</text>
-  <text x="772" y="87" fill="#C6F36B" font-family="monospace" font-size="11">PRJ_02</text>
-  <!-- Network Nodes -->
-  <circle cx="480" cy="282" r="54" fill="#080907" stroke="#C6F36B" stroke-width="2"/>
-  <text x="440" y="286" fill="#C6F36B" font-family="monospace" font-size="13">LIFELINK</text>
-  <line x1="250" y1="192" x2="432" y2="262" stroke="#C6F36B" stroke-opacity="0.45" stroke-dasharray="5 5"/>
-  <line x1="710" y1="192" x2="528" y2="262" stroke="#C6F36B" stroke-opacity="0.45" stroke-dasharray="5 5"/>
-  <line x1="250" y1="382" x2="432" y2="306" stroke="#C6F36B" stroke-opacity="0.45" stroke-dasharray="5 5"/>
-  <line x1="710" y1="382" x2="528" y2="306" stroke="#C6F36B" stroke-opacity="0.45" stroke-dasharray="5 5"/>
-  <rect x="120" y="152" width="180" height="72" fill="#080907" stroke="#C6F36B" stroke-opacity="0.35"/>
-  <text x="142" y="193" fill="#F5F5F0" font-family="monospace" font-size="12">DONOR_REGISTRY</text>
-  <rect x="660" y="152" width="180" height="72" fill="#080907" stroke="#C6F36B" stroke-opacity="0.35"/>
-  <text x="682" y="193" fill="#F5F5F0" font-family="monospace" font-size="12">BLOOD_REQUESTS</text>
-  <rect x="120" y="346" width="180" height="72" fill="#080907" stroke="#C6F36B" stroke-opacity="0.35"/>
-  <text x="142" y="387" fill="#F5F5F0" font-family="monospace" font-size="12">DONOR_DISCOVERY</text>
-  <rect x="660" y="346" width="180" height="72" fill="#080907" stroke="#C6F36B" stroke-opacity="0.35"/>
-  <text x="682" y="387" fill="#F5F5F0" font-family="monospace" font-size="12">BLOOD_BANKS</text>
-  <text x="364" y="446" fill="#93958E" font-family="monospace" font-size="11">MERN STACK // MONGODB · EXPRESS · REACT · NODE</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1008 567" fill="none">
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="1008" y2="567" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="blueBtn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1008" height="567" fill="url(#bgSky)"/>
+
+  <!-- Top Navbar -->
+  <rect width="1008" height="62" fill="#FFFFFF" fill-opacity="0.95"/>
+  <line x1="0" y1="62" x2="1008" y2="62" stroke="#E0F2FE" stroke-width="1.5"/>
+  <rect x="44" y="18" width="26" height="26" rx="7" fill="url(#blueBtn)"/>
+  <path d="M57 25V37M51 31H63" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="80" y="36" fill="#0F172A" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="16">LifeLink</text>
+
+  <text x="348" y="36" fill="#0284C7" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Overview</text>
+  <text x="430" y="36" fill="#64748B" font-family="system-ui, sans-serif" font-weight="500" font-size="12">Appointments</text>
+  <text x="538" y="36" fill="#64748B" font-family="system-ui, sans-serif" font-weight="500" font-size="12">Doctors</text>
+  <text x="612" y="36" fill="#64748B" font-family="system-ui, sans-serif" font-weight="500" font-size="12">Admin</text>
+
+  <rect x="836" y="16" width="128" height="30" rx="15" fill="url(#blueBtn)"/>
+  <text x="857" y="35" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="600" font-size="11.5">Book Slot  -&gt;</text>
+
+  <!-- Left Hero Content -->
+  <rect x="44" y="102" width="224" height="26" rx="13" fill="#E0F2FE" stroke="#BAE6FD"/>
+  <circle cx="60" cy="115" r="3.5" fill="#0284C7"/>
+  <text x="72" y="119" fill="#0369A1" font-family="system-ui, sans-serif" font-weight="600" font-size="10.5">APPOINTMENT MANAGEMENT</text>
+
+  <text x="44" y="176" fill="#0F172A" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="38">Smart Healthcare</text>
+  <text x="44" y="222" fill="#0284C7" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="38">Scheduling.</text>
+
+  <text x="44" y="262" fill="#475569" font-family="system-ui, sans-serif" font-size="13.5">Seamless appointment requests for patients, live</text>
+  <text x="44" y="282" fill="#475569" font-family="system-ui, sans-serif" font-size="13.5">patient records for doctors, and centralized</text>
+  <text x="44" y="302" fill="#475569" font-family="system-ui, sans-serif" font-size="13.5">oversight for clinic administrators.</text>
+
+  <rect x="44" y="330" width="156" height="38" rx="19" fill="url(#blueBtn)"/>
+  <text x="64" y="353" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Request Appointment</text>
+  <rect x="212" y="330" width="136" height="38" rx="19" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.5"/>
+  <text x="238" y="353" fill="#0369A1" font-family="system-ui, sans-serif" font-weight="600" font-size="12">Doctor Portal</text>
+
+  <!-- 3 Role Summary Pills -->
+  <rect x="44" y="408" width="114" height="72" rx="12" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <circle cx="66" cy="430" r="8" fill="#E0F2FE"/>
+  <text x="58" y="454" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="700" font-size="11.5">Patients</text>
+  <text x="58" y="469" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Book &amp; Track</text>
+
+  <rect x="170" y="408" width="114" height="72" rx="12" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <circle cx="192" cy="430" r="8" fill="#E0F2FE"/>
+  <text x="184" y="454" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="700" font-size="11.5">Doctors</text>
+  <text x="184" y="469" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Patient Details</text>
+
+  <rect x="296" y="408" width="114" height="72" rx="12" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <circle cx="318" cy="430" r="8" fill="#E0F2FE"/>
+  <text x="310" y="454" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="700" font-size="11.5">Admins</text>
+  <text x="310" y="469" fill="#64748B" font-family="system-ui, sans-serif" font-size="10">Full Control</text>
+
+  <!-- Right Panel: Clinical Schedule UI Card -->
+  <rect x="458" y="96" width="506" height="418" rx="18" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.5"/>
+  <rect x="458" y="96" width="506" height="52" rx="18" fill="#F0F9FF"/>
+  <rect x="458" y="130" width="506" height="18" fill="#F0F9FF"/>
+  <text x="484" y="126" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="700" font-size="13.5">Scheduled Appointments &amp; Patient Queue</text>
+  <rect x="838" y="110" width="104" height="24" rx="12" fill="#E0F2FE"/>
+  <text x="854" y="126" fill="#0284C7" font-family="system-ui, sans-serif" font-weight="600" font-size="10.5">LIVE QUEUE</text>
+
+  <!-- Row 1 -->
+  <rect x="484" y="170" width="454" height="82" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="516" cy="211" r="16" fill="#BAE6FD"/>
+  <text x="509" y="216" fill="#0369A1" font-family="system-ui, sans-serif" font-weight="700" font-size="12">AR</text>
+  <text x="546" y="203" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="700" font-size="13">Patient Consultation Request</text>
+  <text x="546" y="224" fill="#64748B" font-family="system-ui, sans-serif" font-size="11.5">Assigned to Dr. Patel · Card &amp; Vitals Synced</text>
+  <rect x="828" y="196" width="90" height="26" rx="13" fill="#E0F2FE"/>
+  <text x="843" y="213" fill="#0284C7" font-family="system-ui, sans-serif" font-weight="600" font-size="10.5">SCHEDULED</text>
+
+  <!-- Row 2 -->
+  <rect x="484" y="268" width="454" height="82" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <circle cx="516" cy="309" r="16" fill="#BAE6FD"/>
+  <text x="509" y="314" fill="#0369A1" font-family="system-ui, sans-serif" font-weight="700" font-size="12">SK</text>
+  <text x="546" y="301" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="700" font-size="13">Doctor Patient-Detail Review</text>
+  <text x="546" y="322" fill="#64748B" font-family="system-ui, sans-serif" font-size="11.5">Medical history &amp; visit notes accessible</text>
+  <rect x="828" y="294" width="90" height="26" rx="13" fill="#DCFCE7"/>
+  <text x="849" y="311" fill="#15803D" font-family="system-ui, sans-serif" font-weight="600" font-size="10.5">CONFIRMED</text>
+
+  <!-- Row 3 -->
+  <rect x="484" y="366" width="454" height="120" rx="12" fill="#F0F9FF" stroke="#BAE6FD"/>
+  <text x="508" y="398" fill="#0369A1" font-family="system-ui, sans-serif" font-weight="700" font-size="12">ADMIN GOVERNANCE PANEL</text>
+  <text x="508" y="422" fill="#475569" font-family="system-ui, sans-serif" font-size="11.5">Role-based access across Users, Doctors &amp; Clinic Slots</text>
+  <rect x="508" y="440" width="128" height="28" rx="6" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="524" y="458" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="600" font-size="10.5">Manage Doctors</text>
+  <rect x="648" y="440" width="128" height="28" rx="6" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="665" y="458" fill="#0F172A" font-family="system-ui, sans-serif" font-weight="600" font-size="10.5">Manage Patients</text>
+  <rect x="788" y="440" width="128" height="28" rx="6" fill="url(#blueBtn)"/>
+  <text x="807" y="458" fill="#FFFFFF" font-family="system-ui, sans-serif" font-weight="600" font-size="10.5">Approve Slots</text>
 </svg>

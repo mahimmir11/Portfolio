@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-export function useActiveSection(sectionIds) {
+export function useActiveSection(sectionIds, key) {
   const [activeId, setActiveId] = useState(sectionIds[0] || 'hero');
 
   useEffect(() => {
@@ -28,7 +28,7 @@ export function useActiveSection(sectionIds) {
 
     elements.forEach((el) => observer.observe(el));
     return () => observer.disconnect();
-  }, [sectionIds]);
+  }, [sectionIds, key]);
 
   return activeId;
 }

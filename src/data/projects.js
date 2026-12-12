@@ -19,11 +19,11 @@ export const PROJECTS = [
   {
     id: 'scalesight',
     code: 'PRJ_02',
-    name: 'SCALESIGHT',
+    name: 'ScaleSight',
     subtitle: 'Global Financial Advisory',
     description:
       'Responsive website for a financial advisory firm serving businesses across India and the UAE.',
-    image: '/images/project-scalesight.svg',
+    image: '/images/project-scalesight.jpg',
     technologies: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS'],
     features: [
       'Responsive multi-device layout',
@@ -36,11 +36,11 @@ export const PROJECTS = [
   {
     id: 'nexhire',
     code: 'PRJ_03',
-    name: 'NEXHIRE',
+    name: 'NexHire',
     subtitle: 'Internship & Placement Management System',
     description:
       'Connects students, recruiters, and placement admins through streamlined applications, interview management, and tracking.',
-    image: '/images/project-nexhire.svg',
+    image: '/images/project-nexhire.jpg',
     technologies: ['React.js', 'Node.js', 'Express.js', 'MySQL', 'Prisma ORM', 'JavaScript'],
     features: [
       'Student & recruiter management',
@@ -53,27 +53,27 @@ export const PROJECTS = [
   {
     id: 'lifelink',
     code: 'PRJ_04',
-    name: 'LIFELINK',
-    subtitle: 'Blood Donation Management Platform',
+    name: 'LifeLink',
+    subtitle: 'Healthcare Appointment Management Platform',
     description:
-      'A web application connecting blood donors, recipients, and blood banks.',
+      'An appointment management platform connecting patients, doctors, and administrators through streamlined scheduling and patient detail workflows.',
     image: '/images/project-lifelink.svg',
     technologies: ['MongoDB', 'Express.js', 'React.js', 'Node.js'],
     features: [
-      'Donor registration',
-      'Blood requests',
-      'Donor discovery',
-      'Blood bank management',
+      'Patient appointment requests',
+      'Appointment scheduling & tracking',
+      'Doctor access to patient details',
+      'Admin platform management',
     ],
     liveUrl: null,
   },
   {
     id: 'crease',
     code: 'PRJ_05',
-    name: 'CREASE',
-    subtitle: 'Cricket Scoring Application',
+    name: 'Crease',
+    subtitle: 'Cricket Scoring Mobile Application',
     description:
-      'A cricket scoring and match administration application backed by Firebase / Firestore.',
+      'A mobile cricket scoring and match administration application backed by Firebase / Firestore.',
     image: '/images/project-crease.svg',
     technologies: ['React.js', 'Firebase', 'Firestore'],
     features: [
@@ -87,17 +87,34 @@ export const PROJECTS = [
   {
     id: 'famsafe',
     code: 'PRJ_06',
-    name: 'FAMSAFE',
-    subtitle: 'Family Document Management Application',
+    name: 'FamSafe',
+    subtitle: 'Family Document Vault Mobile Application',
     description:
-      'A structured document organization and family access management application backed by Firebase.',
-    image: '/images/project-famsafe.svg',
+      'A structured document organization and family access management mobile application backed by Firebase.',
+    image: '/images/project-famsafe.jpg',
     technologies: ['React.js', 'Firebase'],
     features: [
       'Document organization',
       'Family document management',
       'Firebase integration',
       'Document access management',
+    ],
+    liveUrl: null,
+  },
+  {
+    id: 'letsdoit',
+    code: 'PRJ_07',
+    name: "Let's Do IT",
+    subtitle: 'Task Management & Collaboration Application',
+    description:
+      'A task management application designed to organize daily activities, manage deadlines, and collaborate by assigning tasks to other users through email.',
+    image: '/images/project-letsdoit.jpg',
+    technologies: ['Frontend', 'Backend', 'Database', 'OAuth', 'Email Integration'],
+    features: [
+      'Task Management — Create, edit, delete & complete tasks',
+      'Task Assignment — Assign tasks to users through Gmail',
+      'Smart Notifications — Task updates & deadline reminders',
+      'Authentication — Google, Microsoft & email login',
     ],
     liveUrl: null,
   },
