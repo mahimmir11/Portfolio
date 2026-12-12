@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { ArrowUpRight, CheckCircle2, Github, Lock } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2 } from 'lucide-react';
 import HudFrame from '../components/HudFrame';
 import SectionHeader from '../components/SectionHeader';
 import { PROJECTS } from '../data/projects';
@@ -39,17 +39,33 @@ export default function Projects() {
                         isEven ? 'lg:order-2' : 'lg:order-1'
                       }`}
                     >
-                      <div className="relative overflow-hidden border border-[#C6F36B]/18 bg-[#080907]">
-                        <div className="flex items-center justify-between border-b border-white/[0.07] bg-[#11140F] px-3.5 py-2 font-mono text-[10px] tracking-[0.14em] text-[#93958E]">
-                          <span className="text-[#C6F36B]">{project.code}</span>
-                          <span>{project.name} // PREVIEW</span>
+                      <div className="relative overflow-hidden border border-[#C6F36B]/22 bg-[#080907] shadow-[0_14px_40px_rgba(0,0,0,0.65)] transition-colors duration-300 group-hover:border-[#C6F36B]/50">
+                        <div className="flex items-center justify-between border-b border-white/[0.07] bg-[#11140F] px-3.5 py-2.5 font-mono text-[10px] tracking-[0.14em] text-[#93958E]">
+                          <div className="flex items-center gap-2">
+                            <span className="text-[#C6F36B]">{project.code}</span>
+                            <span className="text-white/20">/</span>
+                            <span className="text-[#F5F5F0]/80">{project.name}</span>
+                          </div>
+                          {project.liveUrl ? (
+                            <span className="inline-flex items-center gap-1.5 text-[#C6F36B]">
+                              <span className="h-1.5 w-1.5 rounded-full bg-[#C6F36B] shadow-[0_0_8px_#C6F36B]" />
+                              LIVE
+                            </span>
+                          ) : (
+                            <span className="text-[#93958E]">SYSTEM BUILD</span>
+                          )}
                         </div>
-                        <div className="aspect-[16/9] overflow-hidden">
+                        <div className="relative aspect-[16/9] overflow-hidden bg-[#050605]">
                           <img
                             src={project.image}
                             alt={`${project.name} — ${project.subtitle}`}
                             loading="lazy"
-                            className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+                            className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.035]"
+                          />
+                          {/* Subtle edge polish overlay */}
+                          <div
+                            aria-hidden="true"
+                            className="pointer-events-none absolute inset-0 shadow-[inset_0_0_24px_rgba(8,9,7,0.45)]"
                           />
                         </div>
                       </div>
@@ -61,7 +77,7 @@ export default function Projects() {
                         isEven ? 'lg:order-1' : 'lg:order-2'
                       }`}
                     >
-                      <div className="flex items-center gap-3 font-mono text-xs tracking-[0.16em] text-[#C6F36B]">
+                      <div className="flex flex-wrap items-center gap-3 font-mono text-xs tracking-[0.16em] text-[#C6F36B]">
                         <span>{project.code}</span>
                         <span className="h-px w-8 bg-[#C6F36B]/40" />
                         <span className="text-[#93958E]">{project.subtitle}</span>
@@ -105,48 +121,20 @@ export default function Projects() {
                         ))}
                       </div>
 
-                      {/* Action Buttons (Only active links when verified URLs are provided) */}
-                      <div className="mt-7 flex flex-wrap items-center gap-3 border-t border-white/[0.06] pt-5">
-                        {project.liveUrl ? (
+                      {/* Live Demo Button (shown only when a live deployment exists) */}
+                      {project.liveUrl && (
+                        <div className="mt-7 flex flex-wrap items-center gap-3 border-t border-white/[0.06] pt-5">
                           <a
                             href={project.liveUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 rounded-[2px] bg-[#C6F36B] px-4 py-2.5 font-mono text-xs font-semibold tracking-[0.1em] uppercase text-[#080907] transition-all hover:bg-[#d5f88d] hover:shadow-[0_0_20px_rgba(198,243,107,0.35)]"
+                            className="inline-flex items-center gap-2 rounded-[2px] bg-[#C6F36B] px-5 py-2.5 font-mono text-xs font-semibold tracking-[0.1em] uppercase text-[#080907] transition-all hover:bg-[#d5f88d] hover:shadow-[0_0_20px_rgba(198,243,107,0.35)]"
                           >
                             <span>LIVE DEMO</span>
                             <ArrowUpRight className="h-3.5 w-3.5" />
                           </a>
-                        ) : (
-                          <span
-                            title="Add liveUrl in src/data/projects.js when deployed"
-                            className="inline-flex items-center gap-2 rounded-[2px] border border-white/[0.1] bg-[#11140F] px-4 py-2.5 font-mono text-[11px] tracking-[0.1em] uppercase text-[#93958E]"
-                          >
-                            <Lock className="h-3 w-3 text-[#C6F36B]/70" />
-                            <span>LIVE DEMO // URL PENDING</span>
-                          </span>
-                        )}
-
-                        {project.repoUrl ? (
-                          <a
-                            href={project.repoUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 rounded-[2px] border border-[#C6F36B]/30 bg-[#080907] px-4 py-2.5 font-mono text-xs tracking-[0.1em] uppercase text-[#F5F5F0] transition-colors hover:border-[#C6F36B] hover:text-[#C6F36B]"
-                          >
-                            <Github className="h-3.5 w-3.5" />
-                            <span>GITHUB</span>
-                          </a>
-                        ) : (
-                          <span
-                            title="Add repoUrl in src/data/projects.js when public"
-                            className="inline-flex items-center gap-2 rounded-[2px] border border-white/[0.1] bg-[#11140F] px-4 py-2.5 font-mono text-[11px] tracking-[0.1em] uppercase text-[#93958E]"
-                          >
-                            <Github className="h-3 w-3 text-[#93958E]" />
-                            <span>REPO // LINK PENDING</span>
-                          </span>
-                        )}
-                      </div>
+                        </div>
+                      )}
                     </div>
                   </div>
                 </HudFrame>

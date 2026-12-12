@@ -2,11 +2,11 @@ export const PROJECTS = [
   {
     id: 'intense',
     code: 'PRJ_01',
-    name: 'INTENSE.IN',
+    name: 'InTence',
     subtitle: 'Software Development Agency',
     description:
       'Agency website for software development, web apps, AI solutions, and business automation.',
-    image: '/images/project-intense.svg',
+    image: '/images/project-intence.jpg',
     technologies: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS'],
     features: [
       'Software development showcase',
@@ -15,7 +15,6 @@ export const PROJECTS = [
       'Business automation services',
     ],
     liveUrl: 'https://intence.in',
-    repoUrl: null,
   },
   {
     id: 'scalesight',
@@ -33,7 +32,6 @@ export const PROJECTS = [
       'Performance-oriented frontend',
     ],
     liveUrl: 'https://scalesight.in',
-    repoUrl: null,
   },
   {
     id: 'nexhire',
@@ -51,7 +49,6 @@ export const PROJECTS = [
       'Notifications & placement admin',
     ],
     liveUrl: null,
-    repoUrl: null,
   },
   {
     id: 'lifelink',
@@ -69,7 +66,6 @@ export const PROJECTS = [
       'Blood bank management',
     ],
     liveUrl: null,
-    repoUrl: null,
   },
   {
     id: 'crease',
@@ -87,7 +83,6 @@ export const PROJECTS = [
       'Firebase / Firestore integration',
     ],
     liveUrl: null,
-    repoUrl: null,
   },
   {
     id: 'famsafe',
@@ -105,6 +100,5 @@ export const PROJECTS = [
       'Document access management',
     ],
     liveUrl: null,
-    repoUrl: null,
   },
 ];
