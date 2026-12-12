@@ -16,11 +16,11 @@ export default function BootLoader({ onComplete }) {
 
     const fadeTimer = setTimeout(() => {
       setDone(true);
-    }, 1050);
+    }, 3950);
 
     const completeTimer = setTimeout(() => {
       onComplete?.();
-    }, 1350);
+    }, 4400);
 
     return () => {
       clearTimeout(fadeTimer);
@@ -34,25 +34,25 @@ export default function BootLoader({ onComplete }) {
         <motion.div
           key="mh-splash-loader"
           initial={{ opacity: 1 }}
-          exit={{ opacity: 0, transition: { duration: 0.3, ease: 'easeOut' } }}
+          exit={{ opacity: 0, transition: { duration: 0.45, ease: 'easeOut' } }}
           className="fixed inset-0 z-[100] flex items-center justify-center bg-[#080907]"
           aria-live="polite"
           aria-label="Loading MAHIM_MIR portfolio"
         >
           <div className="relative flex items-center justify-center">
-            {/* Subtle neon-lime ambient glow behind the logo */}
+            {/* Subtle neon-lime ambient glow expanding behind the logo */}
             <motion.div
               aria-hidden="true"
-              initial={{ opacity: 0.15, scale: 0.85 }}
-              animate={{ opacity: 0.55, scale: 1.05 }}
-              transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
-              className="pointer-events-none absolute h-40 w-40 rounded-full bg-[#C6F36B]/15 blur-3xl sm:h-48 sm:w-48"
+              initial={{ opacity: 0.12, scale: 0.85 }}
+              animate={{ opacity: 0.6, scale: 1.08 }}
+              transition={{ duration: 3.95, ease: [0.22, 1, 0.36, 1] }}
+              className="pointer-events-none absolute h-40 w-40 rounded-full bg-[#C6F36B]/18 blur-3xl sm:h-52 sm:w-52"
             />
 
             {/* Exact MH Logo revealed continuously from bottom-left upward to completion */}
             <svg
               viewBox="0 0 256 256"
-              className="relative h-28 w-28 drop-shadow-[0_0_24px_rgba(198,243,107,0.38)] sm:h-36 sm:w-36"
+              className="relative h-28 w-28 drop-shadow-[0_0_24px_rgba(198,243,107,0.4)] sm:h-36 sm:w-36"
               aria-hidden="true"
             >
               <defs>
@@ -69,7 +69,7 @@ export default function BootLoader({ onComplete }) {
                     initial={{ pathLength: shouldReduceMotion ? 1 : 0 }}
                     animate={{ pathLength: 1 }}
                     transition={{
-                      duration: shouldReduceMotion ? 0 : 0.62,
+                      duration: shouldReduceMotion ? 0 : 2.15,
                       ease: [0.32, 0, 0.24, 1],
                     }}
                   />
@@ -84,8 +84,8 @@ export default function BootLoader({ onComplete }) {
                     initial={{ pathLength: shouldReduceMotion ? 1 : 0 }}
                     animate={{ pathLength: 1 }}
                     transition={{
-                      duration: shouldReduceMotion ? 0 : 0.42,
-                      delay: shouldReduceMotion ? 0 : 0.48,
+                      duration: shouldReduceMotion ? 0 : 2.15,
+                      delay: shouldReduceMotion ? 0 : 1.8,
                       ease: [0.22, 1, 0.36, 1],
                     }}
                   />

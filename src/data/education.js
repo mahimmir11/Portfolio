@@ -39,7 +39,7 @@ export const EDUCATION = [
     university: 'Sardar Patel University',
     location: 'Gujarat, India',
     period: '2025 - 2027',
-    graduationYear: '2027 (Pursuing)',
+    graduationYear: '2027',
   },
   {
     id: 'bca',

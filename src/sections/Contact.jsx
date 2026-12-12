@@ -155,11 +155,11 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="relative border-t border-white/[0.06] bg-[#0D100B]/40 py-20 sm:py-28"
+      className="relative overflow-x-clip scroll-mt-14 border-t border-white/[0.06] bg-[#0D100B]/40 pt-6 pb-16 sm:pt-8 sm:pb-24 md:min-h-[calc(100vh-9.5rem)]"
     >
       <div className="tech-grid-bg pointer-events-none absolute inset-0 opacity-45" />
 
-      <div className="relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-10">
+      <div className="relative z-10 mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <SectionHeader
           tag="CONTACT // LET'S BUILD SOMETHING"
           title="Establish Direct Connection"
@@ -425,15 +425,15 @@ export default function Contact() {
                   </div>
                 )}
 
-                <div className="flex flex-wrap items-center justify-between gap-4 pt-1">
-                  <span className="font-mono text-[10px] tracking-[0.12em] uppercase text-[#93958E]">
+                <div className="flex flex-col items-stretch justify-between gap-4 pt-1 sm:flex-row sm:items-center">
+                  <span className="break-all font-mono text-[10px] tracking-[0.12em] uppercase text-[#93958E]">
                     RECIPIENT // {socials.email}
                   </span>
 
                   <button
                     type="submit"
                     disabled={status === 'loading'}
-                    className="inline-flex items-center gap-2.5 rounded-[2px] bg-[#C6F36B] px-6 py-3.5 font-mono text-xs font-semibold tracking-[0.12em] uppercase text-[#080907] transition-all hover:bg-[#d5f88d] hover:shadow-[0_0_24px_rgba(198,243,107,0.35)] disabled:cursor-not-allowed disabled:opacity-60"
+                    className="inline-flex items-center justify-center gap-2.5 rounded-[2px] bg-[#C6F36B] px-6 py-3.5 font-mono text-xs font-semibold tracking-[0.12em] uppercase text-[#080907] transition-all hover:bg-[#d5f88d] hover:shadow-[0_0_24px_rgba(198,243,107,0.35)] disabled:cursor-not-allowed disabled:opacity-60"
                   >
                     {status === 'loading' ? (
                       <>

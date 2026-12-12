@@ -80,7 +80,7 @@ export default function SystemMonitorHUD() {
       </div>
 
       {/* Intentional open negative space so the diagonal laser intersection shines behind the HUD */}
-      <div className="h-24 sm:h-36 lg:h-44" />
+      <div className="h-16 sm:h-28 md:h-32 lg:h-44" />
 
       {/* Horizontal Monitoring Bars */}
       <div className="space-y-5">

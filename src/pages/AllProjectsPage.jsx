@@ -17,10 +17,10 @@ export default function AllProjectsPage({ onBackHome }) {
   });
 
   return (
-    <section className="relative min-h-[calc(100vh-3.5rem)] bg-[#080907] py-14 sm:py-20">
+    <section className="relative min-h-[calc(100vh-3.5rem)] overflow-x-clip bg-[#080907] pt-6 pb-16 sm:pt-8 sm:pb-24">
       <div className="tech-grid-bg pointer-events-none absolute inset-0 opacity-45" />
 
-      <div className="relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-10">
+      <div className="relative z-10 mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         {/* Top Back Navigation */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}

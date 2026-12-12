@@ -16,11 +16,11 @@ export default function LaserBeams() {
       {/* Minimal technical grid */}
       <div className="tech-grid-bg absolute inset-0 opacity-75" />
 
-      {/* Beam Layer 1: Wide soft bloom behind primary diagonals */}
+      {/* Beam Layer 1: Wide soft bloom behind primary diagonals (simplified on mobile for performance) */}
       <svg
         viewBox="0 0 1440 900"
         preserveAspectRatio="none"
-        className="animate-beam-pulse absolute inset-0 h-full w-full"
+        className="animate-beam-pulse hidden sm:block absolute inset-0 h-full w-full"
       >
         <defs>
           <linearGradient id="beamGlowA" x1="0%" y1="100%" x2="100%" y2="0%">

@@ -20,25 +20,25 @@ export default function Hero() {
     >
       <LaserBeams />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1400px] px-4 py-14 sm:px-6 sm:py-20 lg:px-10 lg:py-24">
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
+      <div className="relative z-10 mx-auto w-full max-w-[1440px] px-4 py-10 sm:px-6 sm:py-16 lg:px-10 lg:py-20">
+        <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-12 md:gap-8 lg:gap-10">
           {/* LEFT COLUMN: Status Pill, Oversized Typography, Intro, Actions */}
-          <div className="lg:col-span-6">
+          <div className="md:col-span-6">
             {/* Status Pill */}
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-              className="mb-7 inline-flex items-center gap-2.5 rounded-full border border-[#C6F36B]/22 bg-[#0D100B]/85 px-3.5 py-1.5"
+              className="mb-6 inline-flex max-w-full items-center gap-2 rounded-full border border-[#C6F36B]/22 bg-[#0D100B]/85 px-3 py-1.5 sm:mb-7 sm:gap-2.5 sm:px-3.5"
             >
-              <span className="h-1.5 w-1.5 rounded-full bg-[#C6F36B] shadow-[0_0_8px_#C6F36B]" />
-              <span className="font-mono text-[11px] tracking-[0.14em] uppercase text-[#C6F36B]">
+              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#C6F36B] shadow-[0_0_8px_#C6F36B]" />
+              <span className="font-mono text-[10px] tracking-[0.1em] uppercase text-[#C6F36B] sm:text-[11px] sm:tracking-[0.14em]">
                 {PROFILE.statusLabel}
               </span>
             </motion.div>
 
             {/* Stacked Hero Heading */}
-            <h1 className="font-display text-[clamp(3.6rem,11vw,6.8rem)] font-bold uppercase leading-[0.87] tracking-[-0.04em]">
+            <h1 className="font-display text-[clamp(3.1rem,11.5vw,6.8rem)] font-bold uppercase leading-[0.87] tracking-[-0.04em] md:text-[clamp(3.5rem,7.2vw,6.8rem)]">
               <span className="sr-only">
                 {PROFILE.name} — {PROFILE.title}
               </span>
@@ -140,7 +140,7 @@ export default function Hero() {
           </div>
 
           {/* RIGHT COLUMN: Technical System Monitor HUD */}
-          <div className="lg:col-span-6 lg:pl-6">
+          <div className="md:col-span-6 lg:pl-6">
             <SystemMonitorHUD />
           </div>
         </div>

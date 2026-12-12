@@ -13,9 +13,9 @@ export default function ExperienceEducation() {
   return (
     <section
       id="journey"
-      className="relative border-t border-white/[0.06] bg-[#080907] py-20 sm:py-28"
+      className="relative overflow-x-clip scroll-mt-14 border-t border-white/[0.06] bg-[#080907] pt-6 pb-16 sm:pt-8 sm:pb-24 md:min-h-[calc(100vh-3.5rem)] md:pb-28"
     >
-      <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-10">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <SectionHeader
             tag="CAREER // EXPERIENCE, EDUCATION & CREDENTIALS"

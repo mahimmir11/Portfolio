@@ -43,7 +43,7 @@ export const DEV_LOGS = [
     type: 'EDUCATION',
     title: 'Completed BCA (Navrachna University) & Advancing MCA',
     description:
-      'Graduated BCA in 2025 at Navrachna University and pursuing MCA at G H Patel College, Sardar Patel University (Class of 2027).',
+      'Graduated BCA in 2025 at Navrachna University; Master of Computer Applications (MCA) at G H Patel College, Sardar Patel University (Class of 2027).',
     tags: ['MCA 2027', 'BCA 2025', 'Computer Applications'],
   },
   {

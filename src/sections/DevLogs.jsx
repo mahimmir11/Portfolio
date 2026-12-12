@@ -17,11 +17,11 @@ export default function DevLogs() {
   return (
     <section
       id="logs"
-      className="relative border-t border-white/[0.06] bg-[#0D100B]/40 py-20 sm:py-28"
+      className="relative overflow-x-clip scroll-mt-14 border-t border-white/[0.06] bg-[#0D100B]/40 pt-6 pb-16 sm:pt-8 sm:pb-24 md:min-h-[calc(100vh-3.5rem)] md:pb-28"
     >
       <div className="tech-grid-bg pointer-events-none absolute inset-0 opacity-40" />
 
-      <div className="relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-10">
+      <div className="relative z-10 mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <SectionHeader
           tag="DEV_LOGS // DEVELOPMENT JOURNEY"
           title="Engineering Activity Log"
@@ -31,9 +31,9 @@ export default function DevLogs() {
         <HudFrame className="overflow-hidden bg-[#080907]/92">
           {/* Terminal Top Bar */}
           <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/[0.08] bg-[#11140F] px-4 py-3 sm:px-6">
-            <div className="flex items-center gap-2.5 font-mono text-xs text-[#F5F5F0]">
-              <Terminal className="h-4 w-4 text-[#C6F36B]" />
-              <span>mahim_mir@dev-console:~/logs</span>
+            <div className="flex min-w-0 items-center gap-2.5 font-mono text-xs text-[#F5F5F0]">
+              <Terminal className="h-4 w-4 shrink-0 text-[#C6F36B]" />
+              <span className="truncate">mahim_mir@dev-console:~/logs</span>
             </div>
 
             <div className="flex flex-wrap gap-1.5">

@@ -4,9 +4,11 @@ import { Download, Menu, X } from 'lucide-react';
 import { PROFILE } from '../data/profile';
 
 const NAV_LINKS = [
+  { id: 'hero', label: 'HOME', href: '#hero' },
+  { id: 'about', label: 'ABOUT', href: '#about' },
   { id: 'projects', label: 'PROJECTS', href: '#projects' },
   { id: 'skills', label: 'SKILLS', href: '#skills' },
-  { id: 'logs', label: 'LOGS', href: '#logs' },
+  { id: 'journey', label: 'EXPERIENCE', href: '#journey' },
   { id: 'contact', label: 'CONTACT', href: '#contact' },
 ];
 
@@ -25,24 +27,24 @@ export default function Navbar({ activeSection, onNavigate }) {
     <header className="sticky top-0 z-50 border-b border-white/[0.08] bg-[#080907]/92 backdrop-blur-md">
       <nav
         aria-label="Primary navigation"
-        className="mx-auto flex h-14 max-w-[1400px] items-center justify-between px-4 sm:px-6 lg:px-10"
+        className="mx-auto flex h-14 max-w-[1440px] items-center justify-between gap-2 px-3 sm:px-6 lg:px-10"
       >
         {/* Left: MH Logo + Brand */}
         <a
           href="/#hero"
           onClick={(e) => handleLinkClick(e, 'hero')}
-          className="group flex items-center gap-2.5 font-mono text-sm font-bold tracking-[0.14em] text-[#F5F5F0] transition-colors hover:text-[#C6F36B]"
+          className="group flex shrink-0 items-center gap-2 font-mono text-xs font-bold tracking-[0.12em] text-[#F5F5F0] transition-colors hover:text-[#C6F36B] sm:gap-2.5 sm:text-sm sm:tracking-[0.14em]"
         >
           <img
             src="/images/mh-logo.png"
             alt="MH monogram logo"
-            className="h-6 w-6 shrink-0 object-contain drop-shadow-[0_0_8px_rgba(198,243,107,0.28)] transition-transform duration-200 group-hover:scale-105"
+            className="h-5 w-5 shrink-0 object-contain drop-shadow-[0_0_8px_rgba(198,243,107,0.28)] transition-transform duration-200 group-hover:scale-105 sm:h-6 sm:w-6"
           />
           <span>{PROFILE.brand}</span>
         </a>
 
-        {/* Center: Desktop Links */}
-        <ul className="hidden items-center gap-8 md:flex">
+        {/* Center: Desktop & Tablet Links */}
+        <ul className="hidden items-center md:flex md:gap-3.5 lg:gap-6 xl:gap-8">
           {NAV_LINKS.map((item) => {
             const isActive = activeSection === item.id;
             return (
@@ -50,7 +52,7 @@ export default function Navbar({ activeSection, onNavigate }) {
                 <a
                   href={`/${item.href}`}
                   onClick={(e) => handleLinkClick(e, item.id)}
-                  className={`relative inline-block py-1 font-mono text-xs tracking-[0.16em] uppercase transition-colors duration-200 ${
+                  className={`relative inline-block py-1 font-mono tracking-[0.14em] uppercase transition-colors duration-200 md:text-[11px] lg:text-xs lg:tracking-[0.16em] ${
                     isActive
                       ? 'text-[#F5F5F0]'
                       : 'text-[#93958E] hover:text-[#F5F5F0]'
@@ -71,11 +73,11 @@ export default function Navbar({ activeSection, onNavigate }) {
         </ul>
 
         {/* Right: Direct Resume Download + Mobile Menu */}
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <a
             href={PROFILE.resumePath}
             download={PROFILE.resumeFilename}
-            className="inline-flex items-center gap-2 rounded-[2px] border border-[#C6F36B]/35 bg-[#0D100B] px-3.5 py-1.5 font-mono text-xs tracking-[0.12em] uppercase text-[#F5F5F0] transition-all duration-200 hover:border-[#C6F36B] hover:bg-[#C6F36B]/10 hover:text-[#C6F36B] hover:shadow-[0_0_16px_rgba(198,243,107,0.2)]"
+            className="inline-flex items-center gap-1.5 rounded-[2px] border border-[#C6F36B]/35 bg-[#0D100B] px-2.5 py-1.5 font-mono text-[11px] tracking-[0.08em] uppercase text-[#F5F5F0] transition-all duration-200 hover:border-[#C6F36B] hover:bg-[#C6F36B]/10 hover:text-[#C6F36B] hover:shadow-[0_0_16px_rgba(198,243,107,0.2)] sm:gap-2 sm:px-3.5 sm:text-xs sm:tracking-[0.12em]"
           >
             <Download className="h-3 w-3 text-[#C6F36B]" />
             <span>RESUME.PDF</span>

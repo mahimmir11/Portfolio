@@ -6,13 +6,13 @@ export const PROFILE = {
   location: 'Vadodara, Gujarat, India',
   shortLocation: 'VADODARA, INDIA',
   educationShort: 'MCA (2027)',
-  educationFull: 'MCA – G H Patel College, Sardar Patel University',
+  educationFull: '',
   focusShort: 'MERN & FULL STACK',
   languages: ['English', 'Gujarati', 'Hindi'],
   heroDescription:
-    'Full Stack Developer pursuing an MCA with a foundation in React.js, Node.js, Express.js, MongoDB, and MySQL. Building responsive web applications and scalable solutions that improve user experience.',
+    'Full Stack Developer crafting responsive web applications and scalable backend systems with React, Node.js, Express, MongoDB, and MySQL. Focused on clean architecture, modern interfaces, and solving real-world problems.',
   aboutIntro:
-    'Full Stack Developer pursuing an MCA with a foundation in React.js, Node.js, Express.js, MongoDB, and MySQL. Builds responsive web applications and scalable solutions that improve user experience. Applies strong problem-solving skills, adaptability, and a commitment to continuous learning in development teams.',
+    "I'm Mahim Hussain Mir, a Full Stack Developer driven by curiosity, adaptability, and hands-on engineering. From designing responsive React interfaces to structuring Node.js APIs and relational or NoSQL databases, I focus on writing clean, maintainable code and delivering practical software that feels effortless to use.",
   aboutHighlights: [
     {
       label: 'TECHNICAL FOCUS',
@@ -27,7 +27,7 @@ export const PROFILE = {
       value: 'Fluent in English, Gujarati, and Hindi. Open to full-time roles, internships, and select freelance builds.',
     },
   ],
-  profileImage: '/images/profile-placeholder.svg',
+  profileImage: '/images/profile-mahim.jpg',
   resumePath: '/Mahim_Hussain_Mir_Resume.pdf',
   resumeFilename: 'Mahim_Hussain_Mir_Resume.pdf',
   socials: {

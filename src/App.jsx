@@ -18,7 +18,6 @@ const SECTION_IDS = [
   'about',
   'projects',
   'skills',
-  'logs',
   'journey',
   'contact',
 ];
@@ -30,7 +29,7 @@ function isProjectsRoute() {
 export default function App() {
   const [booted, setBooted] = useState(false);
   const [view, setView] = useState(() => (isProjectsRoute() ? 'projects' : 'home'));
-  const activeSection = useActiveSection(SECTION_IDS, view);
+  const [activeSection, lockActiveSection] = useActiveSection(SECTION_IDS, view);
 
   useEffect(() => {
     const handlePopState = () => {
@@ -50,6 +49,8 @@ export default function App() {
   };
 
   const navigateHomeSection = (sectionId = 'hero') => {
+    lockActiveSection(sectionId || 'hero');
+
     const scrollTarget = () => {
       if (!sectionId || sectionId === 'hero') {
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -57,7 +58,7 @@ export default function App() {
       }
       const el = document.getElementById(sectionId);
       if (el) {
-        el.scrollIntoView({ behavior: 'smooth' });
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     };
 

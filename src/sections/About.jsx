@@ -13,32 +13,32 @@ const INFO_CELLS = [
 
 export default function About() {
   return (
-    <section id="about" className="relative border-t border-white/[0.06] bg-[#080907] py-20 sm:py-28">
-      <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-10">
+    <section id="about" className="relative overflow-x-clip scroll-mt-14 border-t border-white/[0.06] bg-[#080907] pt-6 pb-16 sm:pt-8 sm:pb-24 md:min-h-[calc(100vh-3.5rem)] md:pb-28">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         <SectionHeader
           tag="ABOUT_ME // DEVELOPER PROFILE"
           title="Engineering Modern Web Systems"
-          subtitle="MCA candidate and Full Stack Developer focused on scalable architecture, clean user interfaces, and reliable software."
+          subtitle="Full Stack Developer focused on scalable architecture, responsive interfaces, and practical software engineering."
         />
 
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-10">
-          {/* Profile Image Placeholder */}
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-12 md:gap-8 lg:gap-10">
+          {/* Profile Image */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-4"
+            className="mx-auto w-full max-w-sm md:col-span-5 md:max-w-none lg:col-span-4"
           >
             <HudFrame glowOnHover className="overflow-hidden p-3">
               <div className="relative aspect-[6/7] w-full overflow-hidden bg-[#0D100B]">
                 <img
                   src={PROFILE.profileImage}
-                  alt={`${PROFILE.name} developer profile placeholder`}
+                  alt={PROFILE.name}
                   loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
+                  className="h-full w-full object-cover object-top transition-transform duration-500 hover:scale-[1.03]"
                 />
-                <div className="hud-scanlines pointer-events-none absolute inset-0 opacity-60" />
+                <div className="hud-scanlines pointer-events-none absolute inset-0 opacity-15" />
               </div>
               <div className="mt-3 flex items-center justify-between border-t border-[#C6F36B]/12 pt-3 font-mono text-[11px] tracking-[0.12em] text-[#93958E]">
                 <span>ID // MAHIM_HUSSAIN_MIR</span>
@@ -53,7 +53,7 @@ export default function About() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.55, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-col justify-between gap-6 lg:col-span-8"
+            className="flex flex-col justify-between gap-6 md:col-span-7 lg:col-span-8"
           >
             <HudFrame className="p-6 sm:p-8">
               <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-white/[0.06] pb-4 font-mono text-xs tracking-[0.14em] uppercase">
