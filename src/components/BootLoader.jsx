@@ -1,42 +1,30 @@
 import { useEffect, useState } from 'react';
-import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
+import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 
 export default function BootLoader({ onComplete }) {
   const shouldReduceMotion = useReducedMotion();
-  const [progress, setProgress] = useState(0);
-  const [phaseText, setPhaseText] = useState('INITIALIZING DEVELOPER PORTFOLIO...');
   const [done, setDone] = useState(false);
 
   useEffect(() => {
     if (shouldReduceMotion) {
-      setProgress(100);
-      setPhaseText('SYSTEM ONLINE');
-      const timer = setTimeout(() => {
+      const t = setTimeout(() => {
         setDone(true);
         onComplete?.();
-      }, 250);
-      return () => clearTimeout(timer);
+      }, 280);
+      return () => clearTimeout(t);
     }
 
-    const t1 = setTimeout(() => setProgress(45), 100);
-    const t2 = setTimeout(() => setProgress(82), 420);
-    const t3 = setTimeout(() => {
-      setProgress(100);
-      setPhaseText('SYSTEM ONLINE');
-    }, 760);
-    const t4 = setTimeout(() => {
+    const fadeTimer = setTimeout(() => {
       setDone(true);
     }, 1050);
-    const t5 = setTimeout(() => {
+
+    const completeTimer = setTimeout(() => {
       onComplete?.();
     }, 1350);
 
     return () => {
-      clearTimeout(t1);
-      clearTimeout(t2);
-      clearTimeout(t3);
-      clearTimeout(t4);
-      clearTimeout(t5);
+      clearTimeout(fadeTimer);
+      clearTimeout(completeTimer);
     };
   }, [onComplete, shouldReduceMotion]);
 
@@ -44,47 +32,73 @@ export default function BootLoader({ onComplete }) {
     <AnimatePresence>
       {!done && (
         <motion.div
-          key="boot-loader"
+          key="mh-splash-loader"
           initial={{ opacity: 1 }}
-          exit={{ opacity: 0, transition: { duration: 0.32, ease: 'easeOut' } }}
-          className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#080907] px-6"
+          exit={{ opacity: 0, transition: { duration: 0.3, ease: 'easeOut' } }}
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-[#080907]"
           aria-live="polite"
-          aria-label="Loading developer portfolio"
+          aria-label="Loading MAHIM_MIR portfolio"
         >
-          <div className="tech-grid-bg pointer-events-none absolute inset-0 opacity-60" />
+          <div className="relative flex items-center justify-center">
+            {/* Subtle neon-lime ambient glow behind the logo */}
+            <motion.div
+              aria-hidden="true"
+              initial={{ opacity: 0.15, scale: 0.85 }}
+              animate={{ opacity: 0.55, scale: 1.05 }}
+              transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
+              className="pointer-events-none absolute h-40 w-40 rounded-full bg-[#C6F36B]/15 blur-3xl sm:h-48 sm:w-48"
+            />
 
-          <div className="relative w-full max-w-md border border-[#C6F36B]/20 bg-[#0D100B]/90 p-6 sm:p-8">
-            <span className="absolute -top-px -left-px h-3 w-3 border-t-2 border-l-2 border-[#C6F36B]" />
-            <span className="absolute -top-px -right-px h-3 w-3 border-t-2 border-r-2 border-[#C6F36B]" />
-            <span className="absolute -bottom-px -left-px h-3 w-3 border-b-2 border-l-2 border-[#C6F36B]" />
-            <span className="absolute -bottom-px -right-px h-3 w-3 border-b-2 border-r-2 border-[#C6F36B]" />
+            {/* Exact MH Logo revealed continuously from bottom-left upward to completion */}
+            <svg
+              viewBox="0 0 256 256"
+              className="relative h-28 w-28 drop-shadow-[0_0_24px_rgba(198,243,107,0.38)] sm:h-36 sm:w-36"
+              aria-hidden="true"
+            >
+              <defs>
+                <mask id="mhSplashDrawMask">
+                  <rect width="256" height="256" fill="black" />
+                  {/* Stroke 1: Bottom-left up to M peak -> valley -> second peak -> right leg */}
+                  <motion.path
+                    d="M 10 212 L 79 44 L 111 108 L 173 44 L 98 200"
+                    fill="none"
+                    stroke="white"
+                    strokeWidth="44"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    initial={{ pathLength: shouldReduceMotion ? 1 : 0 }}
+                    animate={{ pathLength: 1 }}
+                    transition={{
+                      duration: shouldReduceMotion ? 0 : 0.62,
+                      ease: [0.32, 0, 0.24, 1],
+                    }}
+                  />
+                  {/* Stroke 2: Continues across H crossbar -> top-right peak -> bottom-right stem */}
+                  <motion.path
+                    d="M 156 129 L 235 129 L 236 42 L 232 212"
+                    fill="none"
+                    stroke="white"
+                    strokeWidth="46"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    initial={{ pathLength: shouldReduceMotion ? 1 : 0 }}
+                    animate={{ pathLength: 1 }}
+                    transition={{
+                      duration: shouldReduceMotion ? 0 : 0.42,
+                      delay: shouldReduceMotion ? 0 : 0.48,
+                      ease: [0.22, 1, 0.36, 1],
+                    }}
+                  />
+                </mask>
+              </defs>
 
-            <div className="flex items-center justify-between font-mono text-xs tracking-[0.2em] text-[#F5F5F0]">
-              <span className="font-semibold">MAHIM_MIR</span>
-              <span className="text-[#C6F36B]">{progress}%</span>
-            </div>
-
-            <div className="mt-4 h-[3px] w-full overflow-hidden bg-white/10">
-              <motion.div
-                className="h-full bg-[#C6F36B] shadow-[0_0_12px_#C6F36B]"
-                initial={{ width: '0%' }}
-                animate={{ width: `${progress}%` }}
-                transition={{ duration: 0.32, ease: 'easeOut' }}
+              <image
+                href="/images/mh-logo.png"
+                width="256"
+                height="256"
+                mask="url(#mhSplashDrawMask)"
               />
-            </div>
-
-            <div className="mt-4 flex items-center gap-2 font-mono text-[11px] tracking-[0.14em] text-[#93958E]">
-              <span
-                className={`inline-block h-1.5 w-1.5 rounded-full ${
-                  progress === 100
-                    ? 'bg-[#C6F36B] shadow-[0_0_8px_#C6F36B]'
-                    : 'bg-[#A6D957] animate-pulse'
-                }`}
-              />
-              <span className={progress === 100 ? 'text-[#C6F36B]' : 'text-[#93958E]'}>
-                {phaseText}
-              </span>
-            </div>
+            </svg>
           </div>
         </motion.div>
       )}

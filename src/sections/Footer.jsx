@@ -12,12 +12,20 @@ export default function Footer() {
   return (
     <footer className="border-t border-white/[0.08] bg-[#080907] py-10">
       <div className="mx-auto flex max-w-[1400px] flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-10">
-        <div>
-          <div className="font-mono text-sm font-bold tracking-[0.16em] text-[#F5F5F0]">
-            {PROFILE.brand}
-          </div>
-          <div className="mt-1 font-mono text-[11px] tracking-[0.14em] uppercase text-[#93958E]">
-            FULL STACK DEVELOPER · © {year} {PROFILE.name}
+        <div className="flex items-center gap-3">
+          <img
+            src="/images/mh-logo.png"
+            alt="MH monogram logo"
+            loading="lazy"
+            className="h-7 w-7 shrink-0 object-contain"
+          />
+          <div>
+            <div className="font-mono text-sm font-bold tracking-[0.16em] text-[#F5F5F0]">
+              {PROFILE.brand}
+            </div>
+            <div className="mt-0.5 font-mono text-[11px] tracking-[0.14em] uppercase text-[#93958E]">
+              FULL STACK DEVELOPER · © {year} {PROFILE.name}
+            </div>
           </div>
         </div>
 

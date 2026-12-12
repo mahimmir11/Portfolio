@@ -27,12 +27,17 @@ export default function Navbar({ activeSection, onNavigate }) {
         aria-label="Primary navigation"
         className="mx-auto flex h-14 max-w-[1400px] items-center justify-between px-4 sm:px-6 lg:px-10"
       >
-        {/* Left: Brand */}
+        {/* Left: MH Logo + Brand */}
         <a
           href="/#hero"
           onClick={(e) => handleLinkClick(e, 'hero')}
-          className="group flex items-center font-mono text-sm font-bold tracking-[0.14em] text-[#F5F5F0] transition-colors hover:text-[#C6F36B]"
+          className="group flex items-center gap-2.5 font-mono text-sm font-bold tracking-[0.14em] text-[#F5F5F0] transition-colors hover:text-[#C6F36B]"
         >
+          <img
+            src="/images/mh-logo.png"
+            alt="MH monogram logo"
+            className="h-6 w-6 shrink-0 object-contain drop-shadow-[0_0_8px_rgba(198,243,107,0.28)] transition-transform duration-200 group-hover:scale-105"
+          />
           <span>{PROFILE.brand}</span>
         </a>
 
